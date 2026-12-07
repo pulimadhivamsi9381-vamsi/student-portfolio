@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #202938;
+  background: #f3f6fb;
+}
+
+header {
+  padding: 16px 8%;
+  background: #17345c;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+section, article {
+  margin-bottom: 20px;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+}
+
+.hero {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 16px;
+  color: white;
+  background: #2459a6;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 28px 16px;
+  }
+}

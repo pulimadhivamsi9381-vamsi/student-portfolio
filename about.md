@@ -1,3 +1,2 @@
 # About
-
-This is the about page for my student portfolio.
+I am learning Python, Git and web development.
